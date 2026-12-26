@@ -6,10 +6,10 @@ I build applications and engineering software, combining engineering knowledge w
 
 ## Tech Stack
 
+- **AI Engineering:** Python, LLMs, RAG, Embeddings, LangChain, Vector Databases, Machine Learning
 - **Frontend:** TypeScript, JavaScript, Angular, React, Next.js, HTML, CSS
-- **Backend:** Node.js, Express, Python, Firebase
-- **Tools:** Git, GitHub, VS Code, Xcode, Kaggle
-- **Other:** Swift, Machine Learning, AI, Computational Modeling
+- **Backend:** Node.js, Express, Python, Firebase, SQL, NOSQL
+- **Tools:** Git, GitHub, VS Code, Xcode, Ollama, AI Agents
 
 ## Links
 
